@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário 2</title>
+</head>
+<body>
+    <h1>Mais sobre formulários</h1>
+    <form action="" method="get">
+        <h2>Label</h2>
+        <!--
+        label -> legenda para item da interface
+        for -> para 
+        -->
+        <label>
+            Nome:
+            <input type="text" name="nome">
+        </label>
+
+        <label for="email"> Email </label>
+        <input type="email" name="email" id="email"><br><br>
+        
+        <h2>Mais elementos de formulário</h2>
+
+        Gênero: <br>
+        <input type="radio" name="genero" id="fem" value="feminino">
+        <label for="fem">Feminino</label>
+        <input type="radio" name="genero" id="masc" value="masculino">
+        <label for="masc">Masculino</label>
+        <br><br>
+
+        Estilo Musical: <br>
+        <input type="checkbox" name="estilo[]" id="rock" value="rock">
+        <label for="rock">Rock</label>
+        <input type="checkbox" name="estilo[]" id="pop" value="pop">
+        <label for="pop">Pop</label>
+        <input type="checkbox" name="estilo[]" id="mpb" value="mpb">
+        <label for="mpb">MPB</label>
+         <br><br>
+
+         <select name="estado" id="estado">
+            <option value="">Selecione um estado</option>
+            <option value="sp">São Paulo</option>
+            <option value="rj">Rio de Janeiro</option>
+            <option value="mg">Minas Gerais</option>
+            <option value="es">Espírito Santo</option>
+         </select>
+         <br><br>
+        
+         Upload de arquivo: <br>
+         <input type="file" name="arquivo">
+
+        <br><br>
+        <input type="submit" value="Cadastrar">
+
+    </form>
+
+    <form>
+        <h2>Fieldset e legend</h2>
+        <!-- fieldset -> agrupa elementos do formulário -->
+        <!-- legend -> legenda para o fieldset -->
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <label for="nome2">Nome:</label>
+            <input type="text" name="nome" id="nome2">
+            <label for="email2">Email:</label>
+            <input type="email" name="email" id="email2">
+            <label for="senha"></label>
+        </fieldset>
+    </form>
+</body>
+</html>

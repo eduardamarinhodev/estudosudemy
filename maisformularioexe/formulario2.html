@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário 2</title>
+  </head>
+  <body>
+    <h1>Exercício Formulários!</h1>
+    <form>
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" /> <br />
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" /><br />
+        <br />
+        <input
+          type="checkbox"
+          name="estilo[]"
+          id="receberemail"
+          value="Quero receber email"
+        />
+        <label for="rock">Quero receber email</label><br /><br />
+        Senha: <br />
+        <input type="password" name="senha" id="senha" /><br /><br />
+      </fieldset>
+    </form>
+    <form>
+      <fieldset>
+        <legend>Mais informações</legend>
+        <input type="radio" name="pessoa" id="pf" value="pessoaf" />
+        <label for="pf">Pessoa física</label>
+        <input type="radio" name="pessoa" id="pj" value="Pessoa Juridíca" />
+        <label for="pj">Pessoa Juridíca</label>
+        <br /><br />
+        <button type="submit">Cadastrar</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
